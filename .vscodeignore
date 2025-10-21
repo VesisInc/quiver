@@ -1,0 +1,9 @@
+out/test/**
+**/*.map
+src/**
+.vscode/**
+.vscode-test/**
+node_modules/**/test/**
+**/*.ts
+.git/**
+**/.DS_Store

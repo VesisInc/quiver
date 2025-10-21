@@ -1,0 +1,99 @@
+{
+  "name": "prompt-hub",
+  "displayName": "Prompt Hub",
+  "description": "A collaborative hub to discover, use, and contribute code prompts directly inside VS Code.",
+  "version": "0.0.1",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.91.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:promptHub.view",
+    "onCommand:prompt-hub.search",
+    "onCommand:prompt-hub.contribute",
+    "onCommand:prompt-hub.refresh"
+  ],
+  "main": "./out/src/main.extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "promptHub",
+          "title": "Prompt Hub",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "promptHub": [
+        {
+          "id": "promptHub.view",
+          "name": "Prompts",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "prompt-hub.search",
+        "title": "Prompt Hub: Search Prompts"
+      },
+      {
+        "command": "prompt-hub.contribute",
+        "title": "Prompt Hub: Contribute Prompt"
+      },
+      {
+        "command": "prompt-hub.refresh",
+        "title": "Prompt Hub: Refresh"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "Prompt Hub",
+      "properties": {
+        "promptHub.defaultAuthor": {
+          "type": "string",
+          "default": "Anonymous",
+          "description": "Default author name used when contributing prompts if not provided."
+        }
+      }
+    }
+  },
+  "files": [
+    "out/**",
+    "assets/prompts.seed.json",
+    "src/data/prompts.json",
+    "media/**",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint . --ext .ts",
+    "pretest": "npm run compile",
+    "test": "node ./out/test/runTest.js",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/glob": "^8.1.0",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.91.0",
+    "@typescript-eslint/eslint-plugin": "^8.5.0",
+    "@typescript-eslint/parser": "^8.5.0",
+    "@vscode/test-electron": "^2.3.9",
+    "chai": "^4.3.10",
+    "eslint": "^9.10.0",
+    "glob": "^10.3.10",
+    "mocha": "^10.7.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2",
+    "vsce": "^2.15.0"
+  }
+}

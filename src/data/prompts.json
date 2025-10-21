@@ -1,0 +1,122 @@
+[
+  {
+    "id": "doc-generator",
+    "title": "Function Docstring Generator",
+    "description": "Generate a JSDoc, Python Docstring, or similar documentation block for the provided function signature.",
+    "tags": [
+      "utility",
+      "documentation",
+      "refactoring"
+    ],
+    "content": "Generate a clear and comprehensive documentation block (e.g., JSDoc, TypeDoc, Sphinx, etc.) for the following function, inferring the purpose, parameters, and return value based on the code structure and naming conventions:\n\n```${language}\n${code_snippet}\n```",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "regex-creator",
+    "title": "Regular Expression Pattern",
+    "description": "Create a regex pattern to match a specific string format (e.g., emails, dates, phone numbers).",
+    "tags": [
+      "utility",
+      "regex",
+      "string-manipulation"
+    ],
+    "content": "Write a regular expression pattern that accurately matches ${string_format} (e.g., a US phone number, a URL, a specific log entry pattern). Explain the pattern components and provide three positive and one negative test case.",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "performance-review",
+    "title": "Code Performance Optimization",
+    "description": "Analyze a code block for complexity and suggest performance improvements, including Big O notation.",
+    "tags": [
+      "performance",
+      "optimization",
+      "advanced"
+    ],
+    "content": "Analyze the time complexity (Big O notation) of the following ${language} code block. Identify any bottlenecks or inefficient practices, and suggest one alternative, more performant implementation if applicable.\n\n```${language}\n${code_snippet}\n```",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "server-setup",
+    "title": "Simple API Endpoint Setup",
+    "description": "Generate boilerplate code for a basic 'GET' endpoint using a specified framework.",
+    "tags": [
+      "framework",
+      "boilerplate",
+      "backend"
+    ],
+    "content": "Write the boilerplate code to set up a simple 'Hello World' GET endpoint at the path '/api/status' using the ${framework} framework in ${language}. Ensure the code is runnable and includes necessary imports.",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "unit-test-scaffold",
+    "title": "Unit Test Scaffolding",
+    "description": "Create a basic unit test file and structure for a given function using a specified testing framework.",
+    "tags": [
+      "testing",
+      "tdd",
+      "utility"
+    ],
+    "content": "Using the ${testing_framework} framework (e.g., Jest, Pytest), create a unit test file for the following ${language} function. Include one basic test case to check for correct output and one test case to check for expected error handling.\n\n```${language}\n${code_snippet}\n```",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "style-refactor",
+    "title": "Refactor to Idiomatic Style",
+    "description": "Refactor a code snippet to be more idiomatic and adhere to the language's best practices.",
+    "tags": [
+      "refactoring",
+      "best-practices",
+      "style"
+    ],
+    "content": "Review the following ${language} code snippet. Refactor it to align with modern, idiomatic ${language} coding standards (e.g., using list comprehensions, ternary operators, or functional approaches). Briefly explain the stylistic improvements.\n\n```${language}\n${code_snippet}\n```",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "git-helper",
+    "title": "Git Command Lookup",
+    "description": "Provide the exact Git command for a specific version control task.",
+    "tags": [
+      "cli",
+      "git",
+      "utility"
+    ],
+    "content": "What is the correct Git command to ${git_task} (e.g., revert a specific commit without removing it from history, squash the last three commits, or remove a file from the repository history)? Provide the command and a one-sentence explanation.",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "error-explainer",
+    "title": "Explain and Fix Error Message",
+    "description": "Analyze a specific error message and suggest the likely cause and fix.",
+    "tags": [
+      "debugging",
+      "troubleshooting",
+      "beginner"
+    ],
+    "content": "I received the following error message in my ${language} environment. Explain in simple terms what the error means, what the most common cause is, and provide a code example illustrating how to fix it.\n\n${error_message}",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "env-var-setup",
+    "title": "Environment Variable Best Practices",
+    "description": "Explain how to securely read an environment variable in a given language/framework.",
+    "tags": [
+      "security",
+      "configuration",
+      "backend"
+    ],
+    "content": "How do I securely read the environment variable named `API_KEY` in ${language} using ${framework_or_library} (e.g., Node.js with `dotenv`, Python with `os.environ`)? Provide a secure code snippet that handles the case where the variable is missing.",
+    "author": "PromptHub Seed"
+  },
+  {
+    "id": "data-conversion",
+    "title": "Data Structure Conversion",
+    "description": "Convert a list/array of objects into a Map/Dictionary for faster lookup.",
+    "tags": [
+      "data-structures",
+      "utility",
+      "intermediate"
+    ],
+    "content": "In ${language}, convert the following Array of Objects into a Map (or Dictionary/Hashmap) where the key is the object's `id` property. Explain why this conversion is beneficial for performance.\n\n```json\n${json_array_snippet}\n```",
+    "author": "PromptHub Seed"
+  }
+]

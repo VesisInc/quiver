@@ -1,0 +1,10 @@
+[
+  {
+    "id": "hello-world",
+    "title": "Hello World Explanation",
+    "description": "Explain a simple Hello World program in the given language.",
+    "tags": ["beginner", "explanation", "hello-world"],
+    "content": "Explain how a Hello World program works in ${language}. Provide a short code snippet and a line-by-line explanation.",
+    "author": "PromptHub Seed"
+  }
+]
