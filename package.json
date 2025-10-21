@@ -1,9 +1,9 @@
 {
-  "name": "prompt-hub",
-  "displayName": "Prompt Hub",
+  "name": "quiver",
+  "displayName": "Quiver",
   "description": "A collaborative hub to discover, use, and contribute code prompts directly inside VS Code.",
   "version": "0.0.1",
-  "publisher": "your-name",
+  "publisher": "vesis-solutions",
   "engines": {
     "vscode": "^1.91.0"
   },
